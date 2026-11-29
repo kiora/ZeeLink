@@ -1,6 +1,6 @@
 # ZeeLink
 
-为春风和极核 Linux 芯片系列车辆（油摩/电摩/电自）仪表打造的手机互联接收端，支持 CarPlay & Android Auto。
+为春风和极核 Linux 芯片系列车辆（油摩/电摩/电自）仪表打造的手机互联接收端，支持 CarPlay & Android Auto
 
 ## 特性
 
